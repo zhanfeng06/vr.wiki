@@ -8,3 +8,18 @@
 
 这篇Blog不错
 http://www.cnblogs.com/onlyforcloud/articles/4444321.html
+
+2、Cache存储器
+CPU的速度远高于内存，当CPU直接从内存中存取数据时要等待一定时间周期，而Cache则可以保存CPU刚用过或循环使用的一部分数据，如果CPU需要再次使用该部分数据时可从Cache中直接调用，这样就避免了重复存取数据，减少了CPU的等待时间，因而提高了系统的效率。Cache又分为L1Cache（一级缓存）和L2Cache（二级缓存），L1Cache主要是集成在CPU内部，而L2Cache集成在主板上或是CPU上。
+http://www.baike.com/wiki/CACHE%E5%AD%98%E5%82%A8%E5%99%A8
+
+3、单总线和多总线
+    单总线：IO、存储器等等都挂在同一根总线下面，工作在同一总线频率；比如ARM
+    多总线：存储器和IO分别挂在不同的总线下面，相互之间需要通过CPU进行通信；比如X86
+
+总线带宽的计算公式如下：
+        BW =（W/8）× f/每个存取周期的时钟数
+【例】总线时钟频率为100MHz的32位总线，若每两个时钟周期完成一次总线存取操作，则总线带宽=32/8×100/2=200MB/s。 
+
+    计算机的位数，32位，64位其实说的是是总线的宽度
+http://blog.csdn.net/salkk123/article/details/51762098
